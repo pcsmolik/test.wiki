@@ -1,3 +1,3 @@
 Test sidebar
-- [Home](/)
+- [Home](./)
 - [Another page link](Another-page)
